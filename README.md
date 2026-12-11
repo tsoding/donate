@@ -16,7 +16,7 @@ Keep in mind that there is no reward for donating through crypto as of right now
 
 ---
 
-**UPD.** It has come to my attention that it is possible to leave a message with a BTC transaction using [`OP_RETURN`][op-return] mechanism. I'm not entire sure how to utilize it. Maybe there are special wallets that enable you to do all of this, but I can read it through a [Blockchain Explorer][blockchain-explorer]. So if you manage to somehow attach a message to your BTC donation through `OP_RETURN` feel free to leave a request or question there and will try to respond somehow.
+**UPD.** It has come to my attention that it is possible to leave a message with a BTC transaction using [`OP_RETURN`][op-return] mechanism. I'm not entirely sure how to utilize it. Maybe there are special wallets that enable you to do all of this, but I can read it through a [Blockchain Explorer][blockchain-explorer]. So if you manage to somehow attach a message to your BTC donation through `OP_RETURN` feel free to leave a request or question there and I will try to respond somehow.
 
 Let me know how exactly you utilize `OP_RETURN` on your end. Also let me know if there is anything similar for Monero.
 
